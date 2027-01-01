@@ -160,13 +160,13 @@ export function Footer() {
           <p className="flex items-center gap-1.5">
             <span>Powered by</span>
             <a
-              href="https://merktop.com"
+              href="https://merktopai.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gold font-semibold tracking-wider hover:text-gold-light transition-colors inline-flex items-center gap-1 group"
-              aria-label="Merktop — opens in new tab"
+              aria-label="Merktop AI — opens in new tab"
             >
-              MERKTOP
+              Merktop AI
               <span
                 aria-hidden
                 className="inline-block w-1.5 h-1.5 rounded-full bg-gold/50 group-hover:bg-gold-light transition"
